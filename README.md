@@ -60,7 +60,7 @@ I'm a Computer Engineer with 5+ years of experience building software for the pu
 
 ### 🎓 Education
 
-- **B.Sc. in Computer Engineering**, UMJ (2020–2025). I was a teaching assistant for Object-Oriented Programming.
+- **B.Sc. in Computer Engineering**, UMJ (2020–2025). 
 - **Postgraduate degree in Offensive Cyber Security**, FIAP (in progress).
 
 ### 📫 Get in touch
