@@ -8,7 +8,7 @@
 
 </div>
 
-Sou Engenheiro da Computação, com mais de 4 anos de experiência desenvolvendo software para o setor público. Desenvolvo aplicativos mobile com **Flutter** e aplicações web com **Angular** e **TypeScript**, usando Clean Architecture, SOLID e TDD.
+Sou Engenheiro da Computação, com mais de 5 anos de experiência desenvolvendo software para o setor público. Desenvolvo aplicativos mobile com **Flutter** e aplicações web com **Angular** e **TypeScript**, usando Clean Architecture, SOLID e TDD.
 
 ### 💼 O que eu faço
 
