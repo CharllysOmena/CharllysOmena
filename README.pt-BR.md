@@ -60,7 +60,7 @@ Sou Engenheiro da Computação, com mais de 5 anos de experiência desenvolvendo
 
 ### 🎓 Formação
 
-- **Bacharelado em Engenharia da Computação**, UMJ (2020–2025). Fui monitor da disciplina de Programação Orientada a Objetos.
+- **Bacharelado em Engenharia da Computação**, UMJ (2020–2025).
 - **Pós-graduação em Offensive Cyber Security**, FIAP (em andamento).
 
 ### 📫 Contato
