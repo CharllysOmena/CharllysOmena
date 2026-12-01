@@ -4,6 +4,8 @@
 
 **Mobile Developer (Flutter) · Front-end Developer (Angular) · Maceió-AL, Brazil 🇧🇷**
 
+**English** · [Português](README.pt-BR.md)
+
 </div>
 
 I'm a Computer Engineer with 5+ years of experience building software for the public sector. I build mobile apps with **Flutter** and web apps with **Angular** and **TypeScript**. I write them with Clean Architecture, SOLID and TDD.
